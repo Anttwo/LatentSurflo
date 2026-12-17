@@ -1,2 +1,3 @@
-# LatentSurflo
-Official implementation of LatentSurflo: Generative Model of Consistent 3D Surface Flows.
+# LatentSurflo: Generative Model of Consistent 3D Surface Flows
+
+Code and models are coming very soon, please stay tuned!
